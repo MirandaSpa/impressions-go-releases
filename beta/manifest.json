@@ -1,7 +1,7 @@
 {
-  "version": "v0.3.1",
-  "channel": "estable",
-  "url": "https://github.com/MirandaSpa/impressions-go-releases/releases/download/v0.3.1/impresions_go-v0.3.1.exe",
-  "sha256": "157e732f5760cf19073077f223aee2e929e48c9f0a4c736c8787ebce1fa804a9",
-  "signature": "CNn9/8YE2aznCfkekPfGT0mzSjGALehhNuLjckUWApQvwmyl5incBJrNDtFghO4WrQVGzwnw+85X2otMWQPfDA=="
+  "version": "v0.4.0-beta.1",
+  "channel": "beta",
+  "url": "https://github.com/MirandaSpa/impressions-go-releases/releases/download/v0.4.0-beta.1/impresions_go-v0.4.0-beta.1.exe",
+  "sha256": "74eb203b05d6fc0492b060013146ff5b115a4493ce20c8622bb465543a92a3db",
+  "signature": "fWaISi+FnNAqa1kuo5qcSvdw/+eA4HILUYbBD9rgaS+jVa2XShDW2X+KnQ8Uh8X0HfCZX11zZ912JP0bEsR9CQ=="
 }
